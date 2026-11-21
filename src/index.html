@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./output.css">
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Miluzka's Sweet Cakes</title>
+</head>
+
+<body class="bg-gray-100 font-poppins">
+
+
+    <header>
+
+
+        <nav id="navbar" class="fixed top-0 left-0 w-full z-50 bg-white/25 backdrop-blur-md text-[#94254c] py-3">
+            <!--Contenedor principal-->
+            <div class="w-full px-6 md:px-10 flex justify-between items-center">
+                <!--Logo-->
+                <a href="#inicio" class="flex items-center gap-3">
+                    <img src="../img/Logo.png" alt="Logo Miluzka's Sweet Cakes" class="w-14 h-14 object-contain">
+                    <span class="text-xl md:text-2xl font-pacifico leading-tight">
+                        Miluzka's <br> Sweet Cakes
+                    </span>
+                </a>
+                <!--Menú-->
+                <ul class="hidden md:flex gap-8">
+                    <li>
+                        <a href="#inicio" class="hover:text-pink-500 transition">
+                            Inicio
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#nosotros" class="hover:text-pink-500 transition">
+                            Nosotros
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#productos" class="hover:text-pink-500 transition">
+                            Productos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#galeria" class="hover:text-pink-500 transition">
+                            Galería
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contacto" class="hover:text-pink-500 transition">
+                            Contacto
+                        </a>
+                    </li>
+                </ul>
+                <button id="menuBtn" type="button" class="md:hidden text-3xl cursor-pointer" aria-label="Abrir menú"
+                    aria-controls="menuMovil" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <div id="menuMovil" class="hidden md:hidden px-6 pt-4 pb-3">
+                <ul class="flex flex-col gap-4 text-center font-semibold">
+                    <li><a href="#inicio" class="hover:text-pink-500 transition">Inicio</a></li>
+                    <li><a href="#nosotros" class="hover:text-pink-500 transition">Nosotros</a></li>
+                    <li><a href="#productos" class="hover:text-pink-500 transition">Productos</a></li>
+                    <li><a href="#galeria" class="hover:text-pink-500 transition">Galería</a></li>
+                    <li><a href="#contacto" class="hover:text-pink-500 transition">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <!--Inicio-->
+        <section id="inicio" class="relative h-[85vh] overflow-hidden">
+            <!--Imagenes del carousel-->
+            <div id="carousel" class="flex h-full transition-transform duration-700 ease-in-out">
+
+                <img src="../img/corousel 1.jpeg" alt="Banner de torta" class="w-full h-full object-cover shrink-0">
+
+                <img src="../img/carousel 2.jpg" alt="Banner de torta" class="w-full h-full object-cover shrink-0">
+
+                <img src="../img/carousel 3.png" alt="Banner de torta" class="w-full h-full object-cover shrink-0">
+            </div>
+
+            <!--Sombreado-->
+            <div class="absolute inset-0 bg-black/40"></div>
+
+            <!-- Contenido -->
+            <div class="absolute inset-0 flex items-center px-8 md:px-16 lg:px-24 pointer-events-none">
+
+                <div class="max-w-6xl mx-auto w-full">
+
+                    <div class="max-w-xl text-left text-white pointer-events-auto">
+
+                        <!--Etiqueta-->
+                        <span
+                            class="inline-block bg-pink-400 text-white text-sm font-semibold px-4 py-2 rounded-lg mb-5">
+                            🎂 Personalización 100% a tu gusto
+                        </span>
+
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                            Bienvenidos a
+                            <span class="block text-pink-300">
+                                Miluzka's Sweet Cakes
+                            </span>
+                        </h1>
+
+                        <p class="text-lg md:text-2xl mb-6">
+                            Endulzamos tus celebraciones con
+                            diseños únicos y sabores especiales.
+                        </p>
+
+                        <p class="text-lg font-bold mb-5">
+                            ¡No esperes más y pídelo aquí!
+                        </p>
+
+                        <a href="#productos"
+                            class="inline-block bg-pink-400 hover:bg-pink-500 text-white font-semibold px-6 py-3 rounded-lg transition duration-300">
+                            Ver productos
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!--Botones-->
+            <button id="anterior" type="button" aria-label="Imagen siguiente"
+                class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/40 text-white p-3 rounded-full hover:bg-black/70 cursor-pointer">&#10094;</button>
+            <button id="siguiente" type="button" aria-label="Imagen siguiente"
+                class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/40 text-white p-3 rounded-full hover:bg-black/70 cursor-pointer">&#10095;</button>
+
+        </section>
+
+        <!--Nosotros-->
+        <section id="nosotros" class="bg-[#fffaf8] py-20 px-6">
+
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-[#5c4b51] mb-4">
+                        Sobre Nosotros
+                    </h2>
+
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        Conoce nuestra pasión por crear momentos dulces
+                        e inolvidables.
+                    </p>
+                </div>
+
+                <!--Imagen y descripción-->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mb-16">
+
+                    <!--Imagen-->
+                    <div>
+                        <img src="../img/torta.jpg" alt="Pastelería Miluzka's Sweet Cakes"
+                            class="w-full h-80 md:h-96 object-cover rounded-2xl shadow-lg">
+                    </div>
+
+                    <!--Información-->
+                    <div>
+                        <h3 class="text-3xl font-semibold text-[#5c4b51] mb-5">
+                            Nuestra Historia
+                        </h3>
+
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Miluzka's Sweet Cakes nació en el año 2009
+                            con el propósito de endulzar los momentos
+                            más especiales de nuestros clientes.
+                        </p>
+
+                        <p class="text-gray-600 leading-relaxed">
+                            Nos especializamos en la elaboración de tortas
+                            personalizadas, cupcakes, brownies, alfajores
+                            y diferentes postres artesanales, combinando
+                            creatividad, sabor y dedicación en cada pedido.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!--Misión y Visión-->
+                <div class="flex flex-col gap-10">
+
+                    <!--Misión-->
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+
+                        <!--Caja de Misión-->
+                        <div class="bg-white p-8 rounded-2xl shadow-md flex-1 w-full">
+                            <h3 class="text-2xl font-bold text-pink-500 mb-4">
+                                Nuestra Misión
+                            </h3>
+
+                            <p class="text-gray-600 leading-relaxed">
+                                Crear postres personalizados que conviertan cada
+                                celebración en un momento inolvidable, combinando
+                                creatividad, sabor y detalles únicos hechos con
+                                dedicación y amor.
+                            </p>
+                        </div>
+
+                        <img src="../img/Mision.png" alt="Símbolo de nuestra misión"
+                            class="w-40 h-40 object-contain shrink-0">
+
+                    </div>
+
+                    <!--Visión-->
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+
+                        <img src="../img/Vision.png" alt="Símbolo de nuestra visión"
+                            class="w-40 h-40 object-contain shrink-0">
+                        <div class="bg-white p-8 rounded-2xl shadow-md flex-1 w-full">
+
+                            <h3 class="text-2xl font-bold text-pink-500 mb-4">
+                                Nuestra Visión
+                            </h3>
+
+                            <p class="text-gray-600 leading-relaxed">
+                                Ser una marca reconocida por transformar ideas
+                                en experiencias dulces y personalizadas,
+                                destacando por la innovación, calidad y
+                                originalidad en cada creación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Productos-->
+        <section id="productos" class="bg-white py-20 px-6">
+
+            <div class="max-w-6xl mx-auto">
+
+                <!--Título-->
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-[#5c4b51] mb-4">
+                        Nuestros Productos
+                    </h2>
+                    <p class="text-gray-600">
+                        Descubre nuestras deliciosas creaciones
+                        preparadas con amor y dedicación.
+                    </p>
+                </div>
+
+                <!--Tarjetas-->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <!--Tortas-->
+                    <div
+                        class="bg-[#fffaf8] rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                        <img src="../img/torta.jpg" alt="Tortas personalizadas" class="w-full h-56 object-cover">
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-bold text-[#5c4b51] mb-3">
+                                Tortas Personalizadas
+                            </h3>
+                            <p class="text-gray-600 mb-5">
+                                Diseños únicos para cumpleaños,
+                                aniversarios y celebraciones.
+                            </p>
+                            <a href="#contacto"
+                                class="inline-block bg-pink-400 hover:bg-pink-500 text-white px-5 py-2 rounded-lg transition">
+                                Cotizar
+                            </a>
+                        </div>
+                    </div>
+
+                    <!--Cupcakes-->
+                    <div
+                        class="bg-[#fffaf8] rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                        <img src="../img/cupcakes.jpg" alt="Cupcakes decorados" class="w-full h-56 object-cover">
+
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-bold text-[#5c4b51] mb-3">
+                                Cupcakes
+                            </h3>
+                            <p class="text-gray-600 mb-5">
+                                Cupcakes artesanales con decoraciones
+                                creativas y deliciosos sabores.
+                            </p>
+                            <a href="#contacto"
+                                class="inline-block bg-pink-400 hover:bg-pink-500 text-white px-5 py-2 rounded-lg transition">
+                                Cotizar
+                            </a>
+                        </div>
+                    </div>
+
+                    <!--Galletas-->
+                    <div
+                        class="bg-[#fffaf8] rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                        <img src="../img/galletas.png" alt="Galletas decoradas" class="w-full h-56 object-cover">
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-bold text-[#5c4b51] mb-3">
+                                Galletas Decoradas
+                            </h3>
+                            <p class="text-gray-600 mb-5">
+                                Galletas personalizadas para eventos,
+                                recuerdos y ocasiones especiales.
+                            </p>
+                            <a href="#contacto"
+                                class="inline-block bg-pink-400 hover:bg-pink-500 text-white px-5 py-2 rounded-lg transition">
+                                Cotizar
+                            </a>
+                        </div>
+                    </div>
+
+                    <!--Packs-->
+                    <div
+                        class="bg-[#fffaf8] rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+                        <img src="../img/productospack.jpg" alt="Packs de dulces" class="w-full h-56 object-cover">
+                        <div class="p-6 text-center">
+                            <h3 class="text-xl font-bold text-[#5c4b51] mb-3">
+                                Packs Dulces
+                            </h3>
+                            <p class="text-gray-600 mb-5">
+                                Combinaciones de postres ideales
+                                para regalar y compartir.
+                            </p>
+                            <a href="#contacto"
+                                class="inline-block bg-pink-400 hover:bg-pink-500 text-white px-5 py-2 rounded-lg transition">
+                                Cotizar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Galería-->
+        <section id="galeria" class="bg-[#fffaf8] py-20 px-6">
+
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-[#5c4b51] mb-4">
+                        Nuestra Galería
+                    </h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        Descubre algunas de nuestras creaciones,
+                        elaboradas con creatividad, dedicación y amor.
+                    </p>
+                </div>
+
+                <!--imagenes-->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!--Cupcakes personalizados-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/cupcackes4.jpg" alt="Cupcakes personalizados"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Cupcakes Personalizados
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--Galletas decoradas-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/galletas4.jpg" alt="Galletas decoradas"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Galletas Decoradas
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--Torta infantil-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/torta1.jpeg" alt="Torta infantil personalizada"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Tortas Infantiles
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--Packs personalizados-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/packs2.jpeg" alt="Packs personalizados"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Packs Personalizados
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--Cupcakes temáticos-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/cupcake2.jpg" alt="Cupcakes temáticos"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Cupcakes Temáticos
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--Torta de celebración-->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-md">
+                        <img src="../img/torta3.jpg" alt="Torta de celebración"
+                            class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition duration-300 flex items-end">
+                            <p class="text-white font-semibold p-5 opacity-0 group-hover:opacity-100 transition">
+                                Tortas de Celebración
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Contactanos-->
+        <section id="contacto" class="bg-pink-50 py-16">
+            <div class="container mx-auto px-6">
+                <!--Título-->
+                <div class="text-center mb-10">
+                    <h2 class="text-4xl font-bold text-pink-600 mb-4">
+                        Contáctanos
+                    </h2>
+                    <p class="text-gray-600">
+                        ¿Tienes alguna consulta o deseas realizar un pedido?
+                        Escríbenos y con gusto te atenderemos.
+                    </p>
+                </div>
+
+                <!--Formulario-->
+                <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-lg">
+
+                    <form id="formContacto" class="space-y-5">
+
+                        <div>
+                            <label for="nombre" class="block mb-2 font-semibold">
+                                Nombre completo
+                            </label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre"
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-pink-500"
+                                required>
+                        </div>
+
+                        <div>
+                            <label for="correo" class="block mb-2 font-semibold">
+                                Correo electrónico
+                            </label>
+                            <input type="email" id="correo" name="correo" placeholder="Ingresa tu correo"
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-pink-500"
+                                required>
+                        </div>
+
+                        <div>
+                            <label for="telefono" class="block mb-2 font-semibold">
+                                Teléfono
+                            </label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu número"
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-pink-500"
+                                required>
+                        </div>
+
+                        <div>
+                            <label for="mensaje" class="block mb-2 font-semibold">
+                                Mensaje
+                            </label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas..."
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-pink-500"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-pink-500 text-white py-3 rounded-lg font-semibold hover:bg-pink-600 transition duration-300">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!--footer-->
+    <footer class="bg-pink-100 text-gray-700 pt-12 pb-6">
+        <div class="container mx-auto px-6">
+
+            <!--Info-->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+                <div>
+                    <h3 class="text-2xl font-bold text-pink-600 mb-4">
+                        Miluzka's Sweet Cakes
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Endulzamos tus momentos especiales con tortas,
+                        cupcakes y deliciosos postres preparados
+                        con mucho amor.
+                    </p>
+                </div>
+
+                <!--Información de contacto-->
+                <div class="text-center">
+                    <h3 class="text-xl font-bold text-pink-600 mb-4">
+                        Contacto
+                    </h3>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex flex-col items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-pink-600"></i>
+                            <span>
+                                Calle Fuente del Maestre<br>
+                                K-9, Ate 15012
+                            </span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2">
+                            <i class="fa-solid fa-phone text-pink-600"></i>
+                            <span>+51 977-630-745</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2">
+                            <i class="fa-solid fa-envelope text-pink-600"></i>
+                            <span class="break-all">
+                                miluzkasweetcakes@gmail.com
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!--Redes Sociales-->
+                <div>
+                    <h3 class="text-xl font-bold text-pink-600 mb-4">
+                        Síguenos
+                    </h3>
+                    <p class="text-gray-600 mb-4">
+                        Descubre nuestras creaciones en redes sociales.
+                    </p>
+
+                    <div class="flex gap-4">
+                        <a href="https://www.facebook.com/Miluzkah?locale=es_LA" aria-label="Facebook"
+                            class="bg-white p-3 rounded-full shadow hover:bg-pink-200 transition">
+                            Facebook
+                        </a>
+
+                        <a href="https://www.instagram.com/miluzkasweetcakes?fbclid=IwY2xjawU5Yk9leHRuA2FlbQIxMABwZG9mBWJyaWQRMUNOTzZ1bVFJNEtuOEZndFhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe49r_uDrV5VZeEWAYrZZ48cDk4KV3Zwt_jCrEobe12i-zTI-LszxvzT_6dcM_aem_JJ-4o9COD9-QUaEdONP4bg"
+                            aria-label="Instagram"
+                            class="bg-white p-3 rounded-full shadow hover:bg-pink-200 transition">
+                            Instagram
+                        </a>
+
+                        <a href="https://www.tiktok.com/@miluzkasweetcakes" aria-label="TikTok"
+                            class="bg-white p-3 rounded-full shadow hover:bg-pink-200 transition">
+                            TikTok
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-pink-300 pt-6 text-center">
+                <p class="text-sm text-gray-600">
+                    &copy; 2026 Miluzka's Sweet Cakes.
+                    Todos los derechos reservados.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+    <script src="../script/script.js"></script>
+</body>
+
+</html>
