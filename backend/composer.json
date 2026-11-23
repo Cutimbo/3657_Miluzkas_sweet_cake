@@ -1,0 +1,20 @@
+{
+    "name": "cutimbo/miluzkas-sweet-cakes-api",
+    "description": "API REST para Miluzka's Sweet Cakes",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Sebastian Cutimbo",
+            "email": "justscuti@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
