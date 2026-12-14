@@ -1,5 +1,5 @@
 @import "tailwindcss";
-
+@source "../backend/public/admin";
 @theme {
     --font-poppins: "Poppins", sans-serif;
     --font-pacifico: "Pacifico", cursive;

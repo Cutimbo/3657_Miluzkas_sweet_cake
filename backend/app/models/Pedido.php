@@ -19,10 +19,10 @@ class Pedido
     public function listar()
     {
         $sql = "SELECT P.PedidoID, P.ClienteID,
-                       C.Nombre AS NombreCliente,
-                       C.Apellido AS ApellidoCliente,
-                       P.FechaPedido, P.FechaEntrega,
-                       P.Estado, P.Total, P.Observaciones
+                    C.Nombre AS NombreCliente,
+                    C.Apellido AS ApellidoCliente,
+                    P.FechaPedido, P.FechaEntrega,
+                    P.Estado, P.Total, P.Observaciones
                 FROM Pedidos P
                 INNER JOIN Clientes C
                     ON P.ClienteID = C.ClienteID
@@ -37,14 +37,17 @@ class Pedido
     public function obtenerPorId($id)
     {
         $sql = "SELECT P.PedidoID, P.ClienteID,
-                       C.Nombre AS NombreCliente,
-                       C.Apellido AS ApellidoCliente,
-                       P.FechaPedido, P.FechaEntrega,
-                       P.Estado, P.Total, P.Observaciones
-                FROM Pedidos P
-                INNER JOIN Clientes C
-                    ON P.ClienteID = C.ClienteID
-                WHERE P.PedidoID = :id";
+                C.Nombre AS NombreCliente,
+                C.Apellido AS ApellidoCliente,
+                C.Telefono AS TelefonoCliente,
+                C.Correo AS CorreoCliente,
+                C.Direccion AS DireccionCliente,
+                P.FechaPedido, P.FechaEntrega,
+                P.Estado, P.Total, P.Observaciones
+            FROM Pedidos P
+            INNER JOIN Clientes C
+                ON P.ClienteID = C.ClienteID
+            WHERE P.PedidoID = :id";
 
         $stmt = $this->conn->prepare($sql);
         $stmt->bindValue(':id', $id, PDO::PARAM_INT);
